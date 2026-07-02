@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Itinerary & Quotation Generator</title>
+<meta name="description" content="Generate branded tour itineraries and quotations in minutes - hotels, taxi circuits, cruises, flights, trains, GST and markup, delivered as PDF, email and WhatsApp.">
+<style>
+  :root { --navy: #0f3057; --gold: #e0a100; --bg: #f4f7fb; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; background: var(--bg); color: #22303f; }
+  header { background: linear-gradient(135deg, var(--navy) 0%, #1d5a8a 100%); color: #fff; padding: 28px 20px 24px; text-align: center; }
+  header h1 { font-size: 1.7rem; letter-spacing: 0.4px; }
+  header h1 span { color: var(--gold); }
+  header p { margin-top: 8px; opacity: 0.85; font-size: 0.95rem; max-width: 720px; margin-left: auto; margin-right: auto; }
+  .steps { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 18px auto 0; max-width: 860px; }
+  .step { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 20px; padding: 6px 14px; font-size: 0.8rem; }
+  main { max-width: 980px; margin: 24px auto 40px; padding: 0 16px; }
+  .form-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 30px rgba(15, 48, 87, 0.12); border-top: 4px solid var(--gold); }
+  .form-card iframe { width: 100%; height: 1600px; border: 0; display: block; }
+  .fallback { text-align: center; padding: 18px; font-size: 0.9rem; }
+  .fallback a { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 8px; margin-top: 8px; font-weight: 600; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 26px 0; }
+  .feature { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 3px 12px rgba(15,48,87,0.08); }
+  .feature h3 { color: var(--navy); font-size: 0.98rem; margin-bottom: 6px; }
+  .feature p { font-size: 0.85rem; color: #5a6b7c; line-height: 1.45; }
+  footer { text-align: center; padding: 18px; color: #7a8a99; font-size: 0.8rem; }
+  @media (max-width: 640px) { .form-card iframe { height: 1900px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Travel Itinerary & <span>Quotation Generator</span></h1>
+  <p>One form, a complete branded quotation - hotel options by category, lowest-vendor taxi circuits, cruises, flights, trains and entry tickets, with GST and markup applied automatically.</p>
+  <div class="steps">
+    <span class="step">1 &middot; Trip details</span>
+    <span class="step">2 &middot; Optional components</span>
+    <span class="step">3 &middot; Costing review + markup</span>
+    <span class="step">4 &middot; PDF &middot; Email &middot; WhatsApp</span>
+  </div>
+</header>
+<main>
+  <div class="form-card">
+    <iframe src="https://n8n-7mnx.srv1714377.hstgr.cloud/form/travel-quotation" title="Quotation Request Form" loading="lazy"></iframe>
+    <div class="fallback">
+      Form not loading? <br>
+      <a href="https://n8n-7mnx.srv1714377.hstgr.cloud/form/travel-quotation" target="_blank" rel="noopener">Open the form in a new tab</a>
+    </div>
+  </div>
+  <div class="features">
+    <div class="feature"><h3>Multi-company branding</h3><p>Pick the company and its logo is fetched from the shared Drive logo folder and placed on the quotation automatically.</p></div>
+    <div class="feature"><h3>Lowest-vendor taxi rates</h3><p>The taxi rate workbook for the destination is scanned across all vendor tabs and the lowest all-inclusive circuit rate is applied. Manual entry is prompted only when no rate exists.</p></div>
+    <div class="feature"><h3>Cruise, flight &amp; train</h3><p>Andaman cruise sectors are priced from the master sheet; flight and train details are asked only when those components are selected.</p></div>
+    <div class="feature"><h3>GST + markup pricing</h3><p>Costs are totalled per hotel category, 5% GST is added, then you review everything and set the markup before the final price is locked.</p></div>
+    <div class="feature"><h3>Three output channels</h3><p>Branded PDF saved to Drive, a drafted email with the PDF attached, and a ready-to-send WhatsApp message with the quotation link.</p></div>
+    <div class="feature"><h3>Clean, conditional design</h3><p>Sections for car, cruise, flight, train or entry tickets appear in the document only when those components are part of the package.</p></div>
+  </div>
+</main>
+<footer>Powered by n8n &middot; Travel Itinerary &amp; Quotation Generator</footer>
+</body>
+</html>
